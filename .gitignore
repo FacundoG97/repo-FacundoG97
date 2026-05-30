@@ -1,0 +1,11 @@
+# Data cruda de Coquitos: NUNCA a GitHub
+coquitos/data/
+
+# Outputs y temporales
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
