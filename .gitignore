@@ -9,3 +9,6 @@ __pycache__/
 
 # Notebooks checkpoints
 .ipynb_checkpoints/
+
+# Claude Code: local-only settings (permisos personales con paths absolutos)
+.claude/settings.local.json
